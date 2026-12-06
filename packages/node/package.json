@@ -34,7 +34,7 @@
         "dist": "pnpm clean && pnpm lint && pnpm test && cross-env-shell NODE_ENV=production \"pnpm build\""
     },
     "dependencies": {
-        "cross-spawn": "^7.0.6",
+        "cross-spawn": "^7.1.1",
         "lodash": "^4.18.1",
         "path-exists": "^5.0.0",
         "tildify": "^3.0.0",
